@@ -30,11 +30,22 @@ The calculator supports the following number types:
 ## Web Interface (Gilles)
 The web interface allows the user to perform differents actions amongst different types of calculator.\
 The following calculator are available:
-- Standard calculator: Allows the user to perform basic arithmetic operations such as `+`, `-`,`*`,`/`
-- Scientific calculator: Gives more options to the user, going from basic arithmetic to more complex functions like trigonometry, logarithms, etc.
-This mode is ideal for users who need advanced mathematical capabilities.
-- Linear equations: Solve single or systems of linear equations (e.g., `2x + 3y = 5`).
-- Unit converter: Allows the  user to convert between different units (e.g., length, weight, temperature) by selecting the desired conversion type and inputting the value to be converted.
+
+### Standard calculator:
+Allows the user to compute basic arithmetic operations with the common operators `+`, `-`,`*`,`/`.
+
+### Scientific calculator:
+Gives more options to the user, going from basic arithmetic to more complex functions like trigonometry, logarithms, etc.
+This mode is ideal for users who need advanced mathematical capabilities.\
+It is important to notice that the user is not able to correct a mistake in his input by moving the cursor. To edit its mistake, it would need to remove everything that is after the mistake.
+
+### Linear equations:
+- Allow the user to solve single linear equation (e.g., `2x + 3 = 7`).
+- Also let the user enter two equations to resolve a system of equations (e.g., `2x + y = 5` and `x - y = 1`).
+
+### Unit converter:
+Allows the  user to convert between different units (e.g., length, weight, temperature) by selecting the desired conversion type and inputting the value to be converted.
+
 
 ## CLI / REPL (Franck)
 *To be completed by Franck.*
