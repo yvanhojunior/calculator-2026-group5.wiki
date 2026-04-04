@@ -13,7 +13,7 @@ All group members are allowed to use AI tools. Usage must be documented.
 ## Gilles
 
 - **Tool**: Copilot (GPT-5.4) vscode extension, ask mode
-- **When**: During creation of the css and creation of accordions elements. As well for the i18n internationalization step and the listeners.
+- **When**: During creation of the css and creation of accordions elements. As well for the i18n internationalization step & the listeners.\ And for the commit messages.
 - **Why**: Syntax and debugging
 - **How**: Interactive chat sessions for debugging and listeners.
 
