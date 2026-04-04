@@ -10,5 +10,12 @@ All group members are allowed to use AI tools. Usage must be documented.
 - **Why**: Code generation, debugging, Git workflow guidance
 - **How**: Interactive chat sessions for Java implementation and Git operations
 
-## Franck and Gilles
+## Gilles
+
+- **Tool**: Copilot (GPT-5.4) vscode extension, ask mode
+- **When**: During creation of the css and creation of accordions elements. As well for the i18n internationalization step and the listeners.
+- **Why**: Syntax and debugging
+- **How**: Interactive chat sessions for debugging and listeners.
+
+## Franck
 *To be completed by each member.*
