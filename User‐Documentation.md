@@ -35,7 +35,7 @@ The following calculator are available:
 Allows the user to compute basic arithmetic operations with the common operators `+`, `-`,`*`,`/`.
 
 ### Scientific calculator:
-Gives more options to the user, going from basic arithmetic to more complex functions like trigonometry, logarithms, etc.
+Gives more options to the user, going from basic arithmetic to more complex operations.
 This mode is ideal for users who need advanced mathematical capabilities.\
 It is important to notice that the user is not able to correct a mistake in his input by moving the cursor. To edit its mistake, it would need to remove everything that is after the mistake.
 
@@ -45,6 +45,9 @@ It is important to notice that the user is not able to correct a mistake in his 
 
 ### Unit converter:
 Allows the  user to convert between different units (e.g., length, weight, temperature) by selecting the desired conversion type and inputting the value to be converted.
+
+### Currency converter:
+Works as a basin currency converter, enter an amount, select two currencies and get the conversion. Rates are updated daily
 
 
 ## CLI / REPL (Franck)
