@@ -7,8 +7,8 @@ All group members are allowed to use AI tools. Usage must be documented.
 
 - **Tool**: Claude Sonnet 4.6 by Anthropic (claude.ai) — free service
 - **When**: During development of issues #5, #6, #17, #18, #19, #93, #100, #101
-- **Why**: Code generation, debugging, Git workflow guidance
-- **How**: Interactive chat sessions for Java implementation and Git operations
+- **Why**: Code generation, debugging
+- **How**: Interactive chat sessions for Java implementation
 
 ## Gilles
 
