@@ -5,7 +5,7 @@ This project is a collaborative software evolution assignment developed by Group
 
 ## Team Members
 - **Yvan** — Backend (Expression Parser, Number Domains)
-- **Franck** — REST API, CLI
+- **Franck** — REST API (#8), CLI (#9), Unit Converter (#13), linear equation solver (#23)
 - **Gilles** — Web-based GUI
 
 ## Project Structure
