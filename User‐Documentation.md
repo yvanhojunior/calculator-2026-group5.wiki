@@ -36,18 +36,20 @@ Allows the user to compute basic arithmetic operations with the common operators
 
 ### Scientific calculator:
 Gives more options to the user, going from basic arithmetic to more complex operations.
-This mode is ideal for users who need advanced mathematical capabilities.\
+This mode offers the usage of complex numbers.
 It is important to notice that the user is not able to correct a mistake in his input by moving the cursor. To edit its mistake, it would need to remove everything that is after the mistake.
 
 ### Linear equations:
 - Allow the user to solve single linear equation (e.g., `2x + 3 = 7`).
 - Also let the user enter two equations to resolve a system of equations (e.g., `2x + y = 5` and `x - y = 1`).
+- The user must use `x` and `y`as input variable and use the following pattern: `ax (+by) + c = d`.
+- Works with decimal numbers but not fractions.
 
 ### Unit converter:
 Allows the  user to convert between different units (e.g., length, weight, temperature) by selecting the desired conversion type and inputting the value to be converted.
 
 ### Currency converter:
-Works as a basin currency converter, enter an amount, select two currencies and get the conversion. Rates are updated daily
+Works as a basic currency converter, enter an amount, select two currencies and get the conversion. Rates are updated daily.
 
 
 ## CLI / REPL (Franck)
