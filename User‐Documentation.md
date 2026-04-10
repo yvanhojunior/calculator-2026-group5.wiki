@@ -25,7 +25,14 @@ The calculator supports the following number types:
 - Supported operations: +, -, *, /
 
 ## REST API (Franck)
-*To be completed by Franck.*
+The REST API allows external clients to access the calculator functionalities via HTTP endpoints.
+
+Available endpoints:
+* `GET /api/calculate?expression=...` — Evaluates an arithmetic expression (e.g., `3+4`, `2*3`)
+* `POST /api/solve` — Solves a single linear equation (e.g., `{"equation": "2x + 3 = 7"}`)
+* `POST /api/solve/system` — Solves a system of two equations (e.g., `{"equations": ["2x + y = 5", "x - y = 1"]}`)
+* `POST /api/convert` — Converts a value between units (e.g., `{"value": 100, "from": "meters", "to": "feet"}`)
+* `GET /api/currencies` — Fetches latest currency exchange rates
 
 ## Web Interface (Gilles)
 The web interface allows the user to perform differents actions amongst different types of calculator.\
@@ -53,4 +60,20 @@ Works as a basic currency converter, enter an amount, select two currencies and 
 
 
 ## CLI / REPL (Franck)
-*To be completed by Franck.*
+The command-line interface (CLI) allows the user to evaluate arithmetic expressions directly from the terminal.
+
+To start the CLI, run the application with the `--cli` argument:
+* From IntelliJ: add `--cli` in the **Program arguments** field of the run configuration
+* From terminal: `java -jar target/calculator-cucumber-0.5.0.jar --cli`
+
+Available commands:
+* `help` — displays available commands and supported operators
+* `exit` or `quit` — exits the REPL
+
+Supported operators: `+`, `-`, `*`, `/`, `^`
+
+Examples:
+* `3 + 4` `= 7`
+* `(5 * 2) - 3` `= 7`
+* `2 ^ 3` `= 8`
+* `10 / (2 + 3)` `= 2`
