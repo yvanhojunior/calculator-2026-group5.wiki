@@ -15,11 +15,12 @@
 
 | Package | Instruction Coverage | Branch Coverage |
 |---------|---------------------|-----------------|
-| calculator | 74% | 49% |
-| calculator.controller | 33% | 0% |
-| calculator.parser | 91% | 75% |
-| visitor | 99% | 86% |
-| **Total** | **75%** | **50%** |
+| calculator | 82% | 73% |
+| calculator.controller | 88% | 77% |
+| calculator.parser | 97% | 97% |
+| calculator.converter| 90% | 72% |
+| visitor | 99% | 87% |
+| **Total** | **84%** | **74%** |
 
 Overall coverage badges (visible in README):
 - Line coverage: **90.6%**
