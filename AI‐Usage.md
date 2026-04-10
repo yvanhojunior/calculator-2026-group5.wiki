@@ -18,4 +18,7 @@ All group members are allowed to use AI tools. Usage must be documented.
 - **How**: Interactive chat sessions for debugging and listeners.
 
 ## Franck
-*To be completed by each member.*
+* Tool: copilot — free service
+* When: During development of issues #8, #9, #13, #25, #26
+* Why: Code generation, debugging, Git workflow guidance and documentation
+* How: Interactive chat sessions for Java implementation, CLI development, merge conflict resolution and GitHub workflow guidance
