@@ -35,7 +35,7 @@ Available endpoints:
 * `GET /api/currencies` — Fetches latest currency exchange rates
 
 ## Web Interface (Gilles)
-The web interface allows the user to perform differents actions amongst different types of calculator.\
+The web interface ([accessible here](https://calculator-g5.alwaysdata.net/)) allows the user to perform differents actions amongst different types of calculator.\
 The following calculator are available:
 
 ### Standard calculator:
