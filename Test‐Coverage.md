@@ -22,7 +22,7 @@
 | visitor | 99% | 87% |
 | **Total** | **84%** | **74%** |
 
-Overall coverage badges (visible in README):
+Overall coverage badges (visible in README) (badges not working yet):
 - Line coverage: **90.6%**
 - Branch coverage: **92.5%**
 
